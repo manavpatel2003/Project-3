@@ -1,0 +1,392 @@
+.container-fluid {
+  max-width: 1209px;
+  margin: 0 auto;
+  padding: 15px;
+}
+
+.card {
+  border-radius: 0 !important;
+}
+
+.card-img-top {
+  border-radius: 0 !important;
+}
+
+.card-body p a {
+  color: #505d68;
+  text-decoration: none;
+}
+
+/* Header Section */
+
+.navbar_underline {
+  border-bottom: 1px solid #505d68;
+}
+
+.search-container {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.search-container button {
+  font-weight: 400;
+  font-size: 12px;
+  float: right;
+}
+
+.search-container input[type="text"] {
+  font-size: 14px;
+  padding: 8px 30px 8px 8px;
+  border-color: #c2d1d9;
+  border-width: 1px;
+  border-radius: 5px 0 0 5px;
+}
+
+.search-container [type="button"]:not(:disabled),
+[type="reset"]:not(:disabled),
+[type="submit"]:not(:disabled),
+button:not(:disabled) {
+  border: none;
+  background-color: rgba(66, 75, 90, 1);
+  padding: 10.5px;
+  width: 92px;
+  cursor: pointer;
+  color: white;
+  border-radius: 0 5px 5px 0;
+}
+
+/* Home Section */
+
+.title h1 {
+  font-size: 50px;
+  font-weight: 600;
+  color: #505d68;
+  letter-spacing: 0px;
+}
+
+.homeinfo {
+  padding-top: 125px;
+  animation: fade-down 1s;
+}
+
+.homeinfo .card-body p {
+  color: #505d68;
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+/* Solution Section */
+
+.solution_section .title {
+  padding: 20px 0 20px 0;
+}
+
+.solution_section h1 {
+  font-size: 50px;
+  font-weight: 600;
+  line-height: 64px;
+  letter-spacing: 0;
+}
+
+.solution_section .card-body p {
+  color: #505d68;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.solution_section img {
+  object-fit: cover;
+  height: 160px;
+}
+
+.solution_info {
+  padding-top: 25px;
+  -webkit-animation: fadeInLeft 1.2s both;
+  -moz-animation: fadeInLeft 1.2s both;
+  -o-animation: fadeInLeft 1.2s both;
+  animation: fadeInLeft 1.2s both;
+}
+
+/* Management Section */
+
+.management_section .title {
+  padding: 20px 0 20px 0;
+}
+
+.management_section .title p {
+  font-size: 32px;
+  line-height: 64px;
+  font-weight: 300;
+  color: #505d68;
+}
+
+.management_section .title h2 {
+  font-size: 50px;
+  font-weight: 600;
+  line-height: 64px;
+  color: #505d68;
+}
+
+ul {
+  list-style-position: outside;
+}
+
+.management_section li {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 45px;
+  color: #505d68;
+}
+
+.management_section img {
+  max-width: 100%;
+}
+
+.management_section .img_col p {
+  color: #505d68;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 64px;
+}
+
+.management_section .row {
+  padding-bottom: 60px;
+}
+
+.management_box {
+  animation: fade-up 1s;
+}
+
+/* footer section */
+
+.thought {
+  margin-left: 10%;
+  border-radius: 19px;
+  background-color: #f2f5f7;
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 80%;
+  padding: 15px;
+  margin-bottom: 5px;
+}
+
+.thought h2 {
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: #505d68;
+}
+
+/* Pagination section */
+
+.center {
+  text-align: center;
+}
+
+.pagination {
+  display: inline-block;
+  padding-bottom: 40px;
+}
+
+.pagination a {
+  color: black;
+  float: left;
+  padding: 8px 16px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+  border: 1px solid #ddd;
+  margin: 0 4px;
+}
+
+.pagination a.active {
+  background-color: #4caf50;
+  color: white;
+  border: 1px solid #4caf50;
+}
+
+.pagination a:hover:not(.active) {
+  background-color: #ddd;
+}
+
+/* Fade Animation */
+
+@keyframes fade-up {
+  0% {
+    opacity: 0;
+    transform: translateY(30px) scale(0.9);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0px) scale(1);
+  }
+}
+
+@-webkit-keyframes fadeInLeft {
+  0% {
+    opacity: 0;
+    -webkit-transform: translateX(-50px);
+  }
+  100% {
+    opacity: 1;
+    -webkit-transform: translateX(0);
+  }
+}
+
+@-moz-keyframes fadeInLeft {
+  0% {
+    opacity: 0;
+    -moz-transform: translateX(-50px);
+  }
+  100% {
+    opacity: 1;
+    -moz-transform: translateX(0);
+  }
+}
+
+@-o-keyframes fadeInLeft {
+  0% {
+    opacity: 0;
+    -o-transform: translateX(-50px);
+  }
+  100% {
+    opacity: 1;
+    -o-transform: translateX(0);
+  }
+}
+
+@keyframes fadeInLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fade-down {
+  0% {
+    opacity: 0;
+    transform: translateY(-30px) scale(0.9);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0px) scale(1);
+  }
+}
+
+/* Responsive CSS */
+
+@media only screen and (max-width: 767px) {
+  .header_section .logo {
+    text-align: center;
+  }
+
+  .col-md-4.search-container {
+    justify-content: center;
+  }
+
+  .search-container {
+    padding-bottom: 15px;
+  }
+
+  .title h1 {
+    font-size: 35px;
+  }
+
+  .homeinfo {
+    padding-top: 80px;
+  }
+
+  .card-body p a {
+    font-size: 13px;
+  }
+
+  .solution_section .title {
+    padding: 80px 0 70px 0;
+  }
+
+  .solution_section .title h1 {
+    line-height: 45px;
+    font-size: 25px;
+  }
+
+  .management_section .title p {
+    font-size: 26px;
+    line-height: 30px;
+  }
+
+  .management_section .title h2 {
+    font-size: 35px;
+    line-height: 40px;
+  }
+
+  .management_section li {
+    font-size: 18px;
+    line-height: 35px;
+  }
+
+  .management_section .img_col p {
+    text-align: center !important;
+    font-size: 15px;
+    line-height: 56px;
+    padding-bottom: 50px;
+  }
+
+  .thought h2 {
+    font-size: 15px;
+  }
+}
+
+@media screen and (min-device-width: 768px) and (max-device-width: 991px) {
+}
+
+@media screen and (min-device-width: 992px) and (max-device-width: 1023px) {
+}
+
+@media screen and (min-device-width: 1024px) and (max-device-width: 1200px) {
+  .card-body p a {
+    font-size: 16px;
+  }
+
+  .col-md-8 {
+    width: 64.666667%;
+  }
+
+  .col-md-4 {
+    flex: 0 0 auto;
+    width: 35.333333%;
+  }
+
+  .pagination {
+    padding-bottom: 65px;
+  }
+}
+
+/* Font Family */
+
+/* @font-face {
+  font-family: general sans;
+  src: url(GeneralSans-Variable.ttf);
+} */
+
+@import url("https://fonts.cdnfonts.com/css/general-sans");
+
+.font_ubuntu {
+  font-family: Ubuntu;
+}
+
+.font_generalsans {
+  font-family: "General Sans", sans-serif;
+  /* font-family: general-sans; */
+}
+
+.font_roboto {
+  font-family: Roboto;
+}
